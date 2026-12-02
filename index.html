@@ -85,8 +85,9 @@ layout: null
 @media(max-width:560px){.rg-card{padding:22px 18px}.rg-actions{grid-template-columns:1fr}}
 </style>
 
+<style id="zday-usability">[hidden]{display:none!important}.zday-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:12px 16px;margin:0 auto;max-width:1100px;font:700 14px/1.4 Arial,sans-serif}.zday-nav a{display:block;color:#35106f;text-decoration:none;padding:10px 13px;border:1px solid #e3ddec;border-radius:10px;background:#fff}.zday-nav a:hover,.zday-nav a:focus-visible{background:#f1eafa;outline:2px solid #d6a72a;outline-offset:2px}.zday-nav a[aria-current="page"]{background:#35106f;color:#fff}.order-link,.research-link{display:inline-block;color:#35106f;font:700 14px Arial,sans-serif;padding:10px;border:1px solid #ded4e8;border-radius:9px;text-decoration:none}.catalog-tools{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}.copy-order{margin-top:12px;background:#fff;color:#35106f;border:1px solid #35106f;border-radius:10px;padding:12px;font:700 16px Arial,sans-serif;width:100%}.order-dock{position:sticky;bottom:8px;z-index:20;background:#35106f;color:#fff;border:1px solid #d6a72a;border-radius:12px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 4px 20px #35106f33;margin-bottom:14px}.order-dock a{color:#fff;font-weight:700}.qty button{min-width:44px;min-height:44px}.source-list li{margin-bottom:12px;overflow-wrap:anywhere}.filter-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 20px}.filter-buttons button{padding:10px 13px;border:1px solid #ded4e8;background:white;color:#35106f;border-radius:20px;font-weight:700;cursor:pointer}.filter-buttons button[aria-pressed="true"]{background:#35106f;color:white}</style><meta property="og:image" content="{{ '/zday_logo.png' | absolute_url }}">
 </head>
-<body>
+<body><nav class="zday-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="catalog.html">Catalog</a><a href="research-guide.html">Research Guide</a><a href="news/">Research & News</a><a href="order.html">Order</a></nav>
 
 <div id="researchGate" role="dialog" aria-modal="true" aria-labelledby="rgTitle" hidden>
   <div class="rg-card">
@@ -116,7 +117,7 @@ layout: null
     <div class="actions">
       <a class="btn primary" href="catalog.html">View Product Catalog</a>
       <a class="btn secondary" href="research-guide.html">Explore the Research Guide</a>
-      <a class="btn primary" href="/news/">Research &amp; News</a>
+      <a class="btn primary" href="{{ '/news/' | relative_url }}">Research &amp; News</a>
     </div>
     <section class="news-section" aria-labelledby="latestResearchTitle">
       <div class="news-head">
@@ -134,7 +135,7 @@ layout: null
         </a>
         {% endfor %}
       </div>
-      <a class="news-all" href="/news/">View All Research →</a>
+      <a class="news-all" href="{{ '/news/' | relative_url }}">View All Research →</a>
     </section>
 
 
@@ -168,7 +169,7 @@ layout: null
       <p><b>Email:</b> <a href="mailto:Zdayvitamins@gmail.com">Zdayvitamins@gmail.com</a></p>
       <p><b>Phone/Text:</b> <a href="tel:+18329301678">(832) 930-1678</a></p>
     </section>
-    <footer><b>Z Day Research Products</b><br>Quality • Value • Service</footer>
+    <footer><b>Z Day Research Products</b><br>For Research & Educational Purposes Only</footer>
   </div>
 
 <script id="zday-research-gate-script">
