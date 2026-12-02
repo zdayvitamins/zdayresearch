@@ -28,18 +28,26 @@ collections:
         name: "evidence"
         widget: "select"
         required: false
-        options: ["Human Research", "Animal Research", "Cell Research", "Preclinical Research", "General Education"]
+        options: ["Human Research", "Animal Research", "Cell Research", "Preclinical Research", "General Education", "Mixed Evidence"]
       - label: "Topics"
         name: "topics"
         widget: "select"
         multiple: true
         required: false
-        options: ["Tirzepatide", "Retatrutide", "GLP-1", "Sermorelin", "Tesamorelin", "CJC No DAC", "Ipamorelin", "Growth Hormone", "IGF-1", "MOTS-C", "NAD+", "SS-31", "Mitochondria", "Wolverine", "BPC-157", "TB-500", "GHK-Cu", "GLOW", "KLOW", "KPV", "Glutathione", "Melanotan II", "PT-141", "L-Carnitine", "Bacteriostatic Water", "Research Basics"]
+        options: ["Tirzepatide", "Retatrutide", "GLP-1", "Sermorelin", "Tesamorelin", "CJC No DAC", "Ipamorelin", "Growth Hormone", "IGF-1", "MOTS-C", "NAD+", "SS-31", "Mitochondria", "Wolverine", "BPC-157", "TB-500", "GHK-Cu", "GLOW", "KLOW", "KPV", "Glutathione", "Melanotan II", "PT-141", "L-Carnitine", "Bacteriostatic Water", "DSIP", "Research Basics"]
       - {label: "Short Summary", name: "excerpt_text", widget: "text", hint: "1–2 sentences shown on the homepage and news feed."}
       - {label: "Featured Image", name: "image", widget: "image", required: false}
       - {label: "Post", name: "body", widget: "markdown"}
       - {label: "Research Source / Citation", name: "source_title", widget: "text", required: false}
-      - {label: "Source Link", name: "source_url", widget: "string", required: false}
+      - {label: "Source Link", name: "source_url", widget: "string", required: false, hint: "One URL only. Use Additional Research Sources below for multiple studies.", pattern: ["^https?://[^\\s]+$", "Enter one complete URL without spaces"]}
+      - label: "Additional Research Sources"
+        name: "sources"
+        widget: "list"
+        required: false
+        summary: "{{fields.title}}"
+        fields:
+          - {label: "Source Title", name: "title", widget: "string"}
+          - {label: "Source URL", name: "url", widget: "string"}
       - {label: "Layout", name: "layout", widget: "hidden", default: "post"}
 
   - name: "customer_feedback"
