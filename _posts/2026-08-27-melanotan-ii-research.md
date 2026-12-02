@@ -7,6 +7,7 @@ evidence: "Human Research"
 excerpt_text: "Early melanocortin research involving Melanotan II explored pigmentation, while human studies also reported unexpected effects involving sexual function."
 source_title: "Historical human melanocortin-receptor research involving Melanotan II and sexual response."
 source_url: ""
+topics: [Melanotan II]
 ---
 
 🧬 **THE UNEXPECTED SIDE OF MELANOCORTIN RESEARCH**

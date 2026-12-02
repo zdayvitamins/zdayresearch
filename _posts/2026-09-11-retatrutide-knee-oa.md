@@ -7,6 +7,7 @@ evidence: "Human Research"
 excerpt_text: "Phase 3 research examined retatrutide in adults with obesity or overweight and knee osteoarthritis, including weight and pain outcomes."
 source_title: "Eli Lilly. Phase 3 retatrutide results involving obesity and knee osteoarthritis, June 6, 2026."
 source_url: "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-drove-substantial-improvements"
+topics: [Retatrutide, GLP-1]
 ---
 
 🧬 **WHY STUDY WEIGHT AND KNEE PAIN TOGETHER?**

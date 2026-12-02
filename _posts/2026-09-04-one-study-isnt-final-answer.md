@@ -7,6 +7,7 @@ evidence: "General Education"
 excerpt_text: "A single study can be interesting, but replication, study design, population, and the total body of evidence matter."
 source_title: "General research-literacy reference."
 source_url: ""
+topics: [Research Basics]
 ---
 
 🧬 **ONE STUDY ISN'T THE FINAL ANSWER**

@@ -7,6 +7,7 @@ evidence: "Human Research"
 excerpt_text: "A 2026 randomized study examined how a specific oral NAD+ formulation affected intracellular whole-blood NAD+ in adults ages 45–75."
 source_title: "2026 randomized placebo-controlled Phase 0/1b study of a specially formulated oral NAD+ product in healthy adults ages 45–75."
 source_url: ""
+topics: [NAD+, Mitochondria]
 ---
 
 🧬 **WHAT HAPPENS WHEN RESEARCHERS ACTUALLY MEASURE NAD+?**

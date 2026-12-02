@@ -7,6 +7,7 @@ evidence: "Human Research"
 excerpt_text: "PT-141 (bremelanotide) has been studied specifically for sexual desire and sexual dysfunction through central melanocortin signaling."
 source_title: "FDA. Vyleesi (bremelanotide) — acquired, generalized HSDD indication in certain premenopausal women."
 source_url: "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/210557Orig1s000MultidisciplineR.pdf"
+topics: [PT-141]
 ---
 
 ❤️🧬 **PT-141 AND SEXUAL-FUNCTION RESEARCH**

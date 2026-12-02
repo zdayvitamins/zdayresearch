@@ -7,6 +7,7 @@ evidence: "Human Research"
 excerpt_text: "Phase 3 TRIUMPH-1 results examined retatrutide in adults with obesity and reported substantial average weight reduction over 80 weeks."
 source_title: "Eli Lilly. TRIUMPH-1 Phase 3 results, June 6, 2026."
 source_url: "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-drove-substantial-improvements"
+topics: [Retatrutide, GLP-1]
 ---
 
 🧬 **RETATRUTIDE PHASE 3: TRIUMPH-1**

@@ -7,6 +7,7 @@ evidence: "Preclinical Research"
 excerpt_text: "A 2026 study explored an unexpected side of MOTS-c: antibacterial and immune-related activity in cell and animal models."
 source_title: "Rice MC, et al. (2026). MOTS-c is a mitochondrial-encoded interferon-linked host defense peptide. eLife."
 source_url: "https://doi.org/10.7554/eLife.87615.3"
+topics: [MOTS-C, Mitochondria]
 ---
 
 🧬 **ANOTHER SIDE OF MOTS-C RESEARCH**

@@ -7,6 +7,7 @@ evidence: "General Education"
 excerpt_text: "Carnitine helps transport long-chain fatty acids into mitochondria, where they can participate in energy metabolism."
 source_title: "General biochemical physiology: the carnitine shuttle and mitochondrial fatty-acid oxidation."
 source_url: ""
+topics: [L-Carnitine]
 ---
 
 🚌 **WHAT DOES L-CARNITINE ACTUALLY DO?**

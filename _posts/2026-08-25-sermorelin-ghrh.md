@@ -7,6 +7,7 @@ evidence: "General Education"
 excerpt_text: "Sermorelin is related to growth hormone-releasing hormone biology, making it useful for understanding how the body regulates GH signaling."
 source_title: "General endocrine physiology: GHRH, pituitary GH secretion, and the GH/IGF-1 axis."
 source_url: ""
+topics: [Sermorelin, Growth Hormone]
 ---
 
 🧬 **FOLLOWING THE BODY'S GH SIGNALING PATHWAY**

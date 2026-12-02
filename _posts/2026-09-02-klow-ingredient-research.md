@@ -7,6 +7,7 @@ evidence: "Preclinical Research"
 excerpt_text: "KLOW contains GHK-Cu, BPC-157, TB-500, and KPV. The research surrounding each ingredient involves different experimental pathways."
 source_title: "Ingredient-level research overview; individual-component evidence does not establish effects of the combined formulation."
 source_url: ""
+topics: [KLOW, GHK-Cu, BPC-157, TB-500, KPV]
 ---
 
 🧬 **KLOW: FOUR INGREDIENTS, DIFFERENT RESEARCH QUESTIONS**

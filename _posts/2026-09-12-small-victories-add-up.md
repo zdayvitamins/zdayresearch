@@ -7,6 +7,7 @@ evidence: "General Education"
 excerpt_text: "Research is interesting, but consistency and small wins still matter more than chasing perfection."
 source_title: "Z Day Research community note."
 source_url: ""
+topics: [Research Basics]
 ---
 
 💜 **SMALL VICTORIES ADD UP**

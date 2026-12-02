@@ -7,6 +7,7 @@ evidence: "General Education"
 excerpt_text: "Retatrutide is an investigational single molecule designed to activate GIP, GLP-1, and glucagon receptors."
 source_title: "Eli Lilly. Retatrutide Phase 3 program and mechanism."
 source_url: "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-successful-two-additional"
+topics: [Retatrutide, GLP-1]
 ---
 
 🧬 **RETATRUTIDE: WHY THREE RECEPTORS?**

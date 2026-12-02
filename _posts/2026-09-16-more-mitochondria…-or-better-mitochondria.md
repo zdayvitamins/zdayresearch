@@ -11,6 +11,7 @@ source_title: Gudiksen A, et al. (2026). MOTS-c improves intrinsic muscle
   manner. Free Radical Biology and Medicine.
 source_url: https://doi.org/10.1016/j.freeradbiomed.2026.01.002
 layout: post
+topics: [MOTS-C, Mitochondria]
 ---
 🧬 MORE MITOCHONDRIA… OR BETTER MITOCHONDRIA? ⚡
 

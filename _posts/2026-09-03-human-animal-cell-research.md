@@ -7,6 +7,7 @@ evidence: "General Education"
 excerpt_text: "A quick guide to the evidence labels used throughout Z Day Research & News."
 source_title: "General research-literacy reference."
 source_url: ""
+topics: [Research Basics]
 ---
 
 🧬 **NOT ALL RESEARCH MEANS THE SAME THING**

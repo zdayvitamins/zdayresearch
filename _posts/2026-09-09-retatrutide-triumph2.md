@@ -7,6 +7,7 @@ evidence: "Human Research"
 excerpt_text: "TRIUMPH-2 studied adults with obesity or overweight and type 2 diabetes and reported changes in body weight and A1C over 80 weeks."
 source_title: "Eli Lilly. TRIUMPH-2 Phase 3 topline results, July 23, 2026."
 source_url: "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-successful-two-additional"
+topics: [Retatrutide, GLP-1]
 ---
 
 🧬 **RETATRUTIDE + TYPE 2 DIABETES RESEARCH**

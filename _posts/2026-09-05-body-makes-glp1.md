@@ -7,6 +7,7 @@ evidence: "General Education"
 excerpt_text: "GLP-1 is a naturally occurring gut hormone involved in signaling related to glucose regulation, digestion, and appetite."
 source_title: "General physiology: endogenous glucagon-like peptide-1 signaling."
 source_url: ""
+topics: [GLP-1]
 ---
 
 🧬 **YOUR BODY ALREADY MAKES GLP-1**

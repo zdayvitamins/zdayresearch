@@ -7,6 +7,7 @@ evidence: "Human Research"
 excerpt_text: "SURMOUNT-MAINTAIN studied what happened when participants continued their maximum tolerated tirzepatide dose, reduced to 5 mg, or switched to placebo after initial weight loss."
 source_title: "Eli Lilly. SURMOUNT-MAINTAIN detailed results, May 12, 2026."
 source_url: "https://investor.lilly.com/node/54261"
+topics: [Tirzepatide, GLP-1]
 ---
 
 🧬 **WHAT HAPPENS AFTER THE INITIAL WEIGHT LOSS?**

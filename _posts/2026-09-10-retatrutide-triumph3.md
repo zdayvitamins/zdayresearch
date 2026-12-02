@@ -7,6 +7,7 @@ evidence: "Human Research"
 excerpt_text: "TRIUMPH-3 studied adults with severe obesity and established cardiovascular disease, with or without type 2 diabetes."
 source_title: "Eli Lilly. TRIUMPH-3 Phase 3 topline results, July 23, 2026."
 source_url: "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-successful-two-additional"
+topics: [Retatrutide, GLP-1]
 ---
 
 🧬 **RETATRUTIDE & CARDIOMETABOLIC RESEARCH**

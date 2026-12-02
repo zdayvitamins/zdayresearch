@@ -7,6 +7,7 @@ evidence: "General Education"
 excerpt_text: "Bacteriostatic water is sterile water containing a bacteriostatic preservative and is used as a multi-dose diluent where appropriate."
 source_title: "General pharmaceutical reference: bacteriostatic water as a preserved sterile diluent."
 source_url: ""
+topics: [Bacteriostatic Water, Research Basics]
 ---
 
 🧬 **WHAT IS BACTERIOSTATIC WATER?**

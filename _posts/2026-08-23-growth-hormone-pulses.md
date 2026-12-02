@@ -7,6 +7,7 @@ evidence: "General Education"
 excerpt_text: "Growth hormone is released in pulses rather than at one constant level, making signaling patterns an important part of GH physiology."
 source_title: "General endocrine physiology: pulsatile growth-hormone secretion and hypothalamic regulation."
 source_url: ""
+topics: [Growth Hormone]
 ---
 
 🧬 **GROWTH HORMONE ISN'T JUST A NUMBER**

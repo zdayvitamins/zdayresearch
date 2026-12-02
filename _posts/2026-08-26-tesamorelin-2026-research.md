@@ -7,6 +7,7 @@ evidence: "Human Research"
 excerpt_text: "2026 meta-analyses evaluated tesamorelin in people living with HIV who had HIV-associated lipodystrophy, a specific population that matters when interpreting the results."
 source_title: "Ditta AM, et al. (2026). Efficacy and Safety of Tesamorelin in People Living With HIV (PLWH) With Lipodystrophy: A Systematic Review and Meta-Analysis."
 source_url: "https://pubmed.ncbi.nlm.nih.gov/42538058/"
+topics: [Tesamorelin, Growth Hormone]
 ---
 
 🧬 **TESAMORELIN: POPULATION MATTERS**

@@ -7,6 +7,7 @@ evidence: "Preclinical Research"
 excerpt_text: "A 2026 study investigated SS-31 (elamipretide), mitochondrial bioenergetics, and neural remodeling after experimental spinal cord injury."
 source_title: "Song Z, Ban Z, Zhao H, Mei X. (2026). Elamipretide (SS-31) promotes recovery by preserving mitochondrial bioenergetics and neural remodeling after spinal cord injury. Neurochemistry International."
 source_url: "https://doi.org/10.1016/j.neuint.2026.106171"
+topics: [SS-31, Mitochondria]
 ---
 
 ⚡ **SS-31 AND THE MITOCHONDRIAL POWER PLANT**

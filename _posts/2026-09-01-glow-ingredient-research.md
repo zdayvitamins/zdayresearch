@@ -7,6 +7,7 @@ evidence: "Preclinical Research"
 excerpt_text: "GLOW contains GHK-Cu, BPC-157, and TB-500. This article looks at research areas associated with each ingredient rather than claiming effects for the blend itself."
 source_title: "Ingredient-level research literature; individual-component evidence does not establish effects of the combined formulation."
 source_url: "https://pubmed.ncbi.nlm.nih.gov/42542926/"
+topics: [GLOW, GHK-Cu, BPC-157, TB-500]
 ---
 
 🧬 **GLOW: WHAT ARE THE INGREDIENTS BEING STUDIED FOR?**
