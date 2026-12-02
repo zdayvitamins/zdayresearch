@@ -8,7 +8,7 @@ topics:
 excerpt_text: A player goes down late in the fourth quarter grabbing a calf and
   everyone yells, “Get him electrolytes!” But are football cramps really just
   dehydration? The research says it’s more complicated.
-image: /uploads/1000008579.png
+image: /uploads/1000008579.webp
 source_title: An Evidence-Based Review of the Pathophysiology, Treatment, and
   Prevention of Exercise-Associated Muscle Cramps
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8775277/?utm_source=chatgpt.com

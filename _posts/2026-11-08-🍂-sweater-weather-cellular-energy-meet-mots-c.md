@@ -7,7 +7,7 @@ topics:
   - MOTS-C
 excerpt_text: Cozy season, curious science. Meet the mitochondrial peptide
   helping researchers explore how our cells use fuel.
-image: /uploads/1000009422.png
+image: /uploads/1000009422.webp
 source_title: Lee C, et al. “The mitochondrial-derived peptide MOTS-c promotes
   metabolic homeostasis and reduces obesity and insulin resistance.” Cell
   Metabolism. 2015;21(3):443–454. Findings primarily from cell and mouse

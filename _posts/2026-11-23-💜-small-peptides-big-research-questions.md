@@ -1,27 +1,30 @@
 ---
 title: 💜 Small Peptides, Big Research Questions
-date: 2026-11-22 18:58:00 -06:00
+date: 2026-11-22 18:58:00-06:00
 category: Research 101
 evidence: Human Research
 topics:
-  - Retatrutide
-  - GLP-1
-  - MOTS-C
-  - IGF-1
-  - Wolverine
-excerpt_text: From metabolism to sleep and tissue repair, explore what makes
-  peptide research interesting—plus a little purple-and-gold game-day fun.
-image: /uploads/1000009823.png
-source_title: Published research on MOTS-c and metabolic signaling; DSIP and
-  sleep measurements; BPC-157 and tendon-cell repair processes; and IGF-1 LR3
-  and muscle-cell development. Evidence includes laboratory, animal, and small
-  human studies; research findings do not establish benefits for every product
-  or application.
-source_url: https://pubmed.ncbi.nlm.nih.gov/25738459/
-  https://pubmed.ncbi.nlm.nih.gov/1299794/
-  https://pubmed.ncbi.nlm.nih.gov/21030672/
-  https://www.nature.com/articles/s41598-019-46178-9
+- Retatrutide
+- GLP-1
+- MOTS-C
+- IGF-1
+- Wolverine
+excerpt_text: From metabolism to sleep and tissue repair, explore what makes peptide research interesting—plus a
+  little purple-and-gold game-day fun.
+image: /uploads/1000009823.webp
+source_title: Published research on MOTS-c and metabolic signaling; DSIP and sleep measurements; BPC-157 and tendon-cell
+  repair processes; and IGF-1 LR3 and muscle-cell development. Evidence includes laboratory, animal, and small human
+  studies; research findings do not establish benefits for every product or application.
 layout: post
+sources:
+- title: Research source 1 — pubmed.ncbi.nlm.nih.gov
+  url: https://pubmed.ncbi.nlm.nih.gov/25738459/
+- title: Research source 2 — pubmed.ncbi.nlm.nih.gov
+  url: https://pubmed.ncbi.nlm.nih.gov/1299794/
+- title: Research source 3 — pubmed.ncbi.nlm.nih.gov
+  url: https://pubmed.ncbi.nlm.nih.gov/21030672/
+- title: Research source 4 — www.nature.com
+  url: https://www.nature.com/articles/s41598-019-46178-9
 ---
 🧬 **Small molecules. Plenty to explore.**
 

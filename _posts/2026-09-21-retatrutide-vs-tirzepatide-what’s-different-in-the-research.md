@@ -10,7 +10,7 @@ excerpt_text: Tirzepatide and retatrutide target overlapping metabolic pathways,
   Here’s what human research tells us about how these mechanisms differ, what
   clinical trials have found, and what researchers are still working to
   understand.
-image: /uploads/1000007813.png
+image: /uploads/1000007813.webp
 source_title: >-
   Jastreboff AM, et al. Tirzepatide Once Weekly for the Treatment of Obesity.
   New England Journal of Medicine. 2022.

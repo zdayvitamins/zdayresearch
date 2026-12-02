@@ -13,7 +13,7 @@ topics:
   - KPV
 excerpt_text: From tissue repair to metabolism and sleep, here’s a quick look at
   the research interests behind six peptides in the spotlight.
-image: /uploads/1000009152.png
+image: /uploads/1000009152.webp
 source_title: FDA Pharmacy Compounding Advisory Committee, July 23–24, 2026. The
   agenda identifies the conditions evaluated for these peptides; inclusion in
   the discussion does not establish effectiveness or FDA approval.

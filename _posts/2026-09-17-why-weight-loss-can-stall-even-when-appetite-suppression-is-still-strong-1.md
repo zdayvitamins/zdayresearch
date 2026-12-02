@@ -9,7 +9,7 @@ excerpt_text: Weight loss can slow down or stall even when appetite remains well
   controlled. Here’s what human research tells us about changing energy needs,
   metabolic adaptation, daily movement, and why a plateau doesn’t necessarily
   mean your approach has stopped working.
-image: /uploads/1000007684.png
+image: /uploads/1000007684.webp
 source_title: "Martins et al. — Weight Loss Plateau: Reasons, Challenges, and
   Solutions: A Narrative Review (2026)"
 source_url: https://pubmed.ncbi.nlm.nih.gov/42466371/

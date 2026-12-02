@@ -8,7 +8,7 @@ topics:
 excerpt_text: "A common scare online is that GLP-1s make people lose nothing but
   muscle. The research shows a more balanced story: weight loss may include some
   lean mass, but much of the loss is still fat mass."
-image: /uploads/1000008368.png
+image: /uploads/1000008368.webp
 source_title: "Effect of glucagon-like peptide-1 receptor agonists and
   co-agonists on body composition: Systematic review and network meta-analysis"
 source_url: https://pubmed.ncbi.nlm.nih.gov/39719170/

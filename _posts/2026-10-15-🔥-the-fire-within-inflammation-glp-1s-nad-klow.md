@@ -11,7 +11,7 @@ topics:
 excerpt_text: When the body’s inflammatory alarm stays on, researchers look for
   answers across metabolism, cellular energy, and immune signaling. Here’s where
   tirzepatide, retatrutide, NAD+, and KLOW fit into the research.
-image: /uploads/1000008855.png
+image: /uploads/1000008855.webp
 source_title: "Sources: NIH/NIEHS inflammation overview; tirzepatide biomarker
   analysis (PMID 42233927); retatrutide biomarker analysis (PMID 42608321);
   nicotinamide riboside COPD trial (PMID 39548320); KPV study (PMID 18061177);

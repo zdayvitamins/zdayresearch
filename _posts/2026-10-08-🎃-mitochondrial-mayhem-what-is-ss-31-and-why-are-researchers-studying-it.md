@@ -10,7 +10,7 @@ topics:
 excerpt_text: Your cells run on tiny power plants called mitochondria. SS-31 is
   being studied for how it interacts with the inner mitochondrial membrane,
   cellular energy production, and oxidative stress.
-image: /uploads/1000008665.png
+image: /uploads/1000008665.webp
 source_title: "Elamipretide: A Review of Its Structure, Mechanism of Action, and
   Therapeutic Potential"
 source_url: https://pubmed.ncbi.nlm.nih.gov/39940712/

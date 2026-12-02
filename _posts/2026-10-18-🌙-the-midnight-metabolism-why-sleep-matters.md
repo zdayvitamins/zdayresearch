@@ -7,7 +7,7 @@ topics:
   - Research Basics
 excerpt_text: Your body stays busy while you sleep. Here’s how rest connects to
   hunger, blood sugar, and recovery.
-image: /uploads/1000008907.png
+image: /uploads/1000008907.webp
 source_title: "NIH National Heart, Lung, and Blood Institute — Sleep Deprivation
   and Deficiency: How Sleep Affects Your Health."
 source_url: https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects

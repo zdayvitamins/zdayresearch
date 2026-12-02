@@ -7,7 +7,7 @@ topics:
   - IGF-1
 excerpt_text: No tricks—just a closer look at IGF-1 LR3 and the science behind
   muscle growth signaling. 🧬💪
-image: /uploads/1000009067.png
+image: /uploads/1000009067.webp
 source_title: “Inhibition of activin-like kinase 4/5 attenuates cancer cachexia
   associated muscle wasting.” Scientific Reports (2019).
 source_url: https://www.nature.com/articles/s41598-019-46178-9

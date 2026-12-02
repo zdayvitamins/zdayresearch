@@ -1,29 +1,34 @@
 ---
-title: "🌙 DSIP Spotlight: The Science of Rest & Recharge"
-date: 2026-11-17 11:43:00 -06:00
+title: '🌙 DSIP Spotlight: The Science of Rest & Recharge'
+date: 2026-11-17 11:43:00-06:00
 category: Recovery
 evidence: Human Research
 topics:
-  - Research Basics
-excerpt_text: Explore DSIP’s reported effects on sleep, mood, and emotional
-  well-being—and why this peptide attracts interest in rest and recovery
-  research.
-image: /uploads/1000009771.png
-source_title: >-
-  Human DSIP research:
+- DSIP
+excerpt_text: Explore DSIP’s reported effects on sleep, mood, and emotional well-being—and why this peptide attracts
+  interest in rest and recovery research.
+image: /uploads/1000009771.webp
+source_title: 'Human DSIP research:
 
 
-  1. “Effects of delta sleep-inducing peptide on sleep of chronic insomniac patients. A double-blind study.” (1992)—reported shorter sleep latency and improved sleep efficiency.
+  1. “Effects of delta sleep-inducing peptide on sleep of chronic insomniac patients. A double-blind study.” (1992)—reported
+  shorter sleep latency and improved sleep efficiency.
 
 
-  2. “Acute and delayed effects of DSIP (delta sleep-inducing peptide) on human sleep behavior.” (1981)—reported increased sleep during a monitored observation period.
+  2. “Acute and delayed effects of DSIP (delta sleep-inducing peptide) on human sleep behavior.” (1981)—reported
+  increased sleep during a monitored observation period.
 
 
-  3. “Diabetes mellitus in elderly: geroprotective and antidiabetic properties of delta-sleep induced peptide.” (2004)—pilot study of a DSIP-containing preparation reporting improvements in mood, anxiety, and emotional stability.
-source_url: https://pubmed.ncbi.nlm.nih.gov/1299794/
-  https://pubmed.ncbi.nlm.nih.gov/6895513/
-  https://pubmed.ncbi.nlm.nih.gov/15754961/
+  3. “Diabetes mellitus in elderly: geroprotective and antidiabetic properties of delta-sleep induced peptide.”
+  (2004)—pilot study of a DSIP-containing preparation reporting improvements in mood, anxiety, and emotional stability.'
 layout: post
+sources:
+- title: Research source 1 — pubmed.ncbi.nlm.nih.gov
+  url: https://pubmed.ncbi.nlm.nih.gov/1299794/
+- title: Research source 2 — pubmed.ncbi.nlm.nih.gov
+  url: https://pubmed.ncbi.nlm.nih.gov/6895513/
+- title: Research source 3 — pubmed.ncbi.nlm.nih.gov
+  url: https://pubmed.ncbi.nlm.nih.gov/15754961/
 ---
 🌙 **Meet DSIP: A Small Peptide With an Interesting Sleep Story**
 

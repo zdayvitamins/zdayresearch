@@ -1,19 +1,17 @@
 ---
-title: "🧬 Beyond the Scale: Insulin Resistance, PCOS & Peptide Research"
-date: 2026-12-02 03:14:00 -06:00
+title: '🧬 Beyond the Scale: Insulin Resistance, PCOS & Peptide Research'
+date: 2026-12-02 03:14:00-06:00
 category: Metabolism
 evidence: Human Research
 topics:
-  - Tirzepatide
-  - Retatrutide
-  - GLP-1
-  - MOTS-C
-excerpt_text: How insulin sensitivity affects women and men—and why GLP-1
-  treatments, retatrutide, and MOTS-c are drawing attention in metabolic
-  research.
-image: /uploads/1000010677.png
-source_title: >-
-  NIDDK: Insulin Resistance & Prediabetes.
+- Tirzepatide
+- Retatrutide
+- GLP-1
+- MOTS-C
+excerpt_text: How insulin sensitivity affects women and men—and why GLP-1 treatments, retatrutide, and MOTS-c are
+  drawing attention in metabolic research.
+image: /uploads/1000010677.webp
+source_title: 'NIDDK: Insulin Resistance & Prediabetes.
 
 
   2023 International Evidence-based Guideline for the Assessment and Management of PCOS.
@@ -22,12 +20,24 @@ source_title: >-
   “Tirzepatide for Obesity Treatment and Diabetes Prevention.” New England Journal of Medicine (2025).
 
 
-  “Triple hormone receptor agonist retatrutide for metabolic dysfunction-associated steatotic liver disease: a randomized phase 2a trial.” Nature Medicine (2024).
+  “Triple hormone receptor agonist retatrutide for metabolic dysfunction-associated steatotic liver disease: a randomized
+  phase 2a trial.” Nature Medicine (2024).
 
 
-  Lee et al. “The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis and reduces obesity and insulin resistance.” Cell Metabolism (2015)—cell and mouse research.
-source_url: https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance  https://academic.oup.com/humrep/article/38/9/1655/7241786  https://pubmed.ncbi.nlm.nih.gov/39536238/  https://www.nature.com/articles/s41591-024-03018-2  https://pubmed.ncbi.nlm.nih.gov/25738459/
+  Lee et al. “The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis and reduces obesity and insulin
+  resistance.” Cell Metabolism (2015)—cell and mouse research.'
 layout: post
+sources:
+- title: Research source 1 — www.niddk.nih.gov
+  url: https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance
+- title: Research source 2 — academic.oup.com
+  url: https://academic.oup.com/humrep/article/38/9/1655/7241786
+- title: Research source 3 — pubmed.ncbi.nlm.nih.gov
+  url: https://pubmed.ncbi.nlm.nih.gov/39536238/
+- title: Research source 4 — www.nature.com
+  url: https://www.nature.com/articles/s41591-024-03018-2
+- title: Research source 5 — pubmed.ncbi.nlm.nih.gov
+  url: https://pubmed.ncbi.nlm.nih.gov/25738459/
 ---
 💜 **Sometimes the struggle has more to do with biology than willpower**
 
