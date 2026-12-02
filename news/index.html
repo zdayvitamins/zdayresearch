@@ -53,7 +53,7 @@ title: Research & News
   </style>
 <style id="zday-usability">[hidden]{display:none!important}.zday-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:12px 16px;margin:0 auto;max-width:1100px;font:700 14px/1.4 Arial,sans-serif}.zday-nav a{display:block;color:#35106f;text-decoration:none;padding:10px 13px;border:1px solid #e3ddec;border-radius:10px;background:#fff}.zday-nav a:hover,.zday-nav a:focus-visible{background:#f1eafa;outline:2px solid #d6a72a;outline-offset:2px}.zday-nav a[aria-current="page"]{background:#35106f;color:#fff}.order-link,.research-link{display:inline-block;color:#35106f;font:700 14px Arial,sans-serif;padding:10px;border:1px solid #ded4e8;border-radius:9px;text-decoration:none}.catalog-tools{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}.copy-order{margin-top:12px;background:#fff;color:#35106f;border:1px solid #35106f;border-radius:10px;padding:12px;font:700 16px Arial,sans-serif;width:100%}.order-dock{position:sticky;bottom:8px;z-index:20;background:#35106f;color:#fff;border:1px solid #d6a72a;border-radius:12px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 4px 20px #35106f33;margin-bottom:14px}.order-dock a{color:#fff;font-weight:700}.qty button{min-width:44px;min-height:44px}.source-list li{margin-bottom:12px;overflow-wrap:anywhere}.filter-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 20px}.filter-buttons button{padding:10px 13px;border:1px solid #ded4e8;background:white;color:#35106f;border-radius:20px;font-weight:700;cursor:pointer}.filter-buttons button[aria-pressed="true"]{background:#35106f;color:white}</style><meta property="og:image" content="{{ '/zday_logo.png' | absolute_url }}">
 <link rel="canonical" href="https://zdayresearch.com/news/">
-</head>
+<style>.topic-directory{margin-bottom:32px}.topic-directory h2{color:#3f1d63;margin:0 0 8px;font-size:1.65rem}.topic-intro{color:#6d6874;margin:0 0 18px}.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.topic-browser{background:#fff;border:1px solid #e3ddec;border-top:3px solid #d4af37;border-radius:14px;overflow:hidden}.topic-browser summary{cursor:pointer;display:flex;gap:12px;padding:20px;list-style:none;min-height:140px}.topic-browser summary::-webkit-details-marker{display:none}.topic-icon{font-size:1.6rem}.topic-browser strong{display:block;font-size:1.08rem;color:#3f1d63}.topic-description{display:block;color:#6d6874;font-size:.94rem;line-height:1.5;margin:6px 0 10px}.topic-open{display:block;color:#5b2a86;font-size:.88rem;font-weight:700}.topic-browser[open] .topic-open{display:none}.topic-browser[open] summary{min-height:0;background:#f8f5fb}.topic-browser ul{padding:0 24px 16px 40px;margin:14px 0 0}.topic-browser li{margin-bottom:12px;line-height:1.5}.topic-browser a{color:#3f1d63;text-decoration-thickness:1px;text-underline-offset:3px}.topic-browser summary:focus-visible,.topic-browser a:focus-visible{outline:3px solid #d4af37;outline-offset:3px}@media(max-width:600px){.topic-grid{grid-template-columns:1fr}.topic-browser summary{min-height:0;padding:17px}}</style></head>
 <body><nav class="zday-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../catalog.html">Catalog</a><a href="../research-guide.html">Research Guide</a><a href="../news/">Research & News</a><a href="../order.html">Order</a></nav>
 <header>
   <div class="nav">
@@ -73,7 +73,7 @@ title: Research & News
   </div>
 </section>
 
-<main>
+<main><section class="topic-directory" aria-labelledby="browseTopics"><h2 id="browseTopics">Browse Research Topics</h2><p class="topic-intro">Choose a topic to explore study summaries and plain-language introductions.</p><div class="topic-grid"><details class="topic-browser"><summary><span class="topic-icon" aria-hidden="true">🧪</span><span><strong>Metabolism & GLP-1s</strong><span class="topic-description">Blood sugar, metabolic signaling, and incretin research.</span><span class="topic-open">Explore articles</span></span></summary><ul>{% for post in site.posts %}{% if post.topics contains 'GLP-1' or post.topics contains 'Tirzepatide' or post.topics contains 'Retatrutide' or post.topics contains 'L-Carnitine' %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endif %}{% endfor %}</ul></details><details class="topic-browser"><summary><span class="topic-icon" aria-hidden="true">⚡</span><span><strong>Cellular Energy</strong><span class="topic-description">Mitochondria, energy production, and cellular stress.</span><span class="topic-open">Explore articles</span></span></summary><ul>{% for post in site.posts %}{% if post.topics contains 'Mitochondria' or post.topics contains 'MOTS-C' or post.topics contains 'NAD+' or post.topics contains 'SS-31' %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endif %}{% endfor %}</ul></details><details class="topic-browser"><summary><span class="topic-icon" aria-hidden="true">🧫</span><span><strong>Skin & Tissue Research</strong><span class="topic-description">Copper peptides, research blends, and tissue-response studies.</span><span class="topic-open">Explore articles</span></span></summary><ul>{% for post in site.posts %}{% if post.topics contains 'GHK-Cu' or post.topics contains 'Wolverine' or post.topics contains 'BPC-157' or post.topics contains 'TB-500' or post.topics contains 'GLOW' or post.topics contains 'KLOW' or post.topics contains 'KPV' %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endif %}{% endfor %}</ul></details><details class="topic-browser"><summary><span class="topic-icon" aria-hidden="true">🌙</span><span><strong>Sleep & Recovery</strong><span class="topic-description">Sleep research, growth signals, and recovery biology.</span><span class="topic-open">Explore articles</span></span></summary><ul>{% for post in site.posts %}{% if post.topics contains 'DSIP' or post.topics contains 'Growth Hormone' or post.topics contains 'Sermorelin' or post.topics contains 'Tesamorelin' or post.topics contains 'CJC No DAC' or post.topics contains 'Ipamorelin' or post.topics contains 'IGF-1' %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endif %}{% endfor %}</ul></details></div></section>
   <div class="library-tools">
     <input id="articleSearch" class="search-input" type="search" placeholder="Search research articles…" aria-label="Search research articles">
   </div>
@@ -109,8 +109,7 @@ title: Research & News
 
 <footer>
   <strong>Z Day Research</strong><br>
-  For Research & Educational Purposes Only<br>
-  For Research Purposes Only
+  For Research &amp; Educational Purposes Only
 </footer>
 <script>
 (function(){
@@ -131,7 +130,9 @@ title: Research & News
         card.dataset.topics || ''
       ].join(' ');
 
-      const show = (!q || haystack.includes(q)) && (!activeFilter || haystack.includes(activeFilter));
+      const topicTerms = {metabolism:['metabolism','glp-1','tirzepatide','retatrutide','l-carnitine'],mitochondria:['mitochondria','mots-c','nad+','ss-31'],recovery:['recovery','dsip','growth hormone','sermorelin','tesamorelin','ipamorelin','igf-1'],dsip:['dsip','sleep']};
+      const terms = topicTerms[activeFilter] || [activeFilter];
+      const show = (!q || haystack.includes(q)) && (!activeFilter || terms.some(term=>haystack.includes(term)));
       card.style.display = show ? '' : 'none';
       if (show) visible++;
     });
